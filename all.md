@@ -1,13 +1,3 @@
-Robotics and Engineering
-
-Introductory Projects
-
-INTRODUCTION
-
-The guide below covers everything from simple circuits to single board computers and continues to grow. In addition to this set of lessons, there is a companion set of concepts. These are referenced in the hyperlinks in the text. Please make sure to use them\!
-
-1.  Unless otherwise noted, round all results to the nearest 100th
-2.  Always include the correct units when recording results.
 
 SIMPLE CIRCUIT
 
@@ -139,7 +129,7 @@ TEACHER CHECK \_\_\_\_\_
 
 -----
 
-CHALLENGES (CIRCUITS)
+CHALLENGES CIRCUITS
 
 # Overview
 
@@ -256,7 +246,7 @@ TEACHER CHECK \_\_\_\_\_
 
 -----
 
-OUTPUT PINS
+OUTPUT PINS
 
 # Overview
 
@@ -370,10 +360,6 @@ TEACHER CHECK \_\_\_\_\_
 2.  Set up two LEDs on your breadboard on different pins. Make the LEDs flash alternately (i.e. one is on while the other is off)
 
 TEACHER CHECK \_\_\_\_\_
-
-# 
-
------
 
 # 
 
@@ -574,7 +560,7 @@ TEACHER CHECK \_\_\_\_\_
 
 -----
 
-OHM’S LAW
+OHMS LAW
 
 Overview
 
@@ -1455,7 +1441,7 @@ The neopixel stick is a rigid strip of eight neopixels. Neopixels are addressabl
 
 -----
 
-REAL TIME CLOCK (RTC)
+REAL TIME CLOCK
 
 # Overview
 
@@ -1802,7 +1788,7 @@ void loop() {
 
 -----
 
-De-Bounce Button
+DE-BOUNCE BUTTON
 
 # Overview
 
@@ -1927,8 +1913,6 @@ Using the table below connect the programming cable to your microcontroller.
 | 5V (red)       | 5V                     |
 
  TEACHER CHECK \_\_\_\_
-
------
 
 # Uploading Code
 
@@ -2316,12 +2300,6 @@ Looking at a keypad it is impossible to decipher which pin belongs to which row 
 
 The eight pins on the keypad (4 rows and 4 columns) can be connected to any of the digital pins on your microcontroller.  In the software, you can set the specify the exact pins you are using.
 
-### 
-
------
-
-### 
-
 ### Exercise
 
 1.  Connect the keypad to your microcontroller. After making the connections, complete the table below as a record.
@@ -2646,7 +2624,7 @@ TEACHER CHECK \_\_\_\_
 
 -----
 
-(PWM) DUTY CYCLE
+DUTY CYCLE
 
 # Overview
 
@@ -2688,7 +2666,7 @@ TEACHER CHECK \_\_\_\_
 
 -----
 
-(PWM) ANALOGWRITE
+ANALOGWRITE
 
 # Overview
 
@@ -2934,7 +2912,7 @@ TEACHER CHECK \_\_\_\_
 
 -----
 
-Soft Latching Switch
+SOFT LATCHING SWITCH
 
 # Overview
 
@@ -3090,8 +3068,6 @@ The following are three graphs showing different levels of speed control using t
 ![](images/image88.png)
 
 PWM motor control 50% duty cycle
-
------
 
 ![](images/image68.png)
 
@@ -3542,8 +3518,6 @@ Write a function for scrolling an text across your alphanumeric display. Your fu
 
 Note that in within the example code there is code for scrolling text from the serial port. You will need to isolate this code and move it into a separate function. Then you will need to learn how to pass a string to a function and how to iterate through that string.
 
------
-
 # Switching Modules
 
 Switching modules are modules designed around switching regulators. Switching regulators are much more efficient than linear regulators. The only disadvantage is that they are exclusively designed on surface mount technology, so we can only use them as modules.
@@ -3643,35 +3617,7 @@ Each day make sure to save your code and CAD files in your repository. At the en
 
 -----
 
-BLUETOOTH
-
-OPTO ISOLATION
-
-LIMIT SWITCHES
-
-HEAT DISSIPATION
-
-STEPPER DRIVER
-
-READING ENCODERS
-
-EXTERNAL INTERRUPTS
-
-MCU REGISTERS
-
-TIMING INTERRUPTS
-
-SUPERCAPACITORS
-
-MILLIS()
-
-SINGLE BOARD COMPUTER
-
-ENABLE RPI SERIAL
-
------
-
-WebSockets
+WEBSOCKETS
 
 # Overview
 
@@ -3951,7 +3897,7 @@ Try running this command before and after running ttymidi to see the difference 
 
 -----
 
-Serial Console (CLI)
+SERIAL CONSOLE
 
 # Overview
 
@@ -3966,7 +3912,7 @@ In order to log a screen session use the -L flag. This will create a log file.
 
 -----
 
-EVENT TIMING WITH MILLIS()
+EVENT TIMING WITH MILLIS
 
 # Overview
 
@@ -4072,8 +4018,6 @@ OPTO ISOLATION
 
 -----
 
------
-
 MCU REGISTERS
 
 # Overview
@@ -4086,7 +4030,7 @@ Below is a partial table of all eighty-eight 8-bit working registers. This table
 
 -----
 
-Registers I/O
+REGISTERS IO
 
 # Overview
 
@@ -4134,7 +4078,7 @@ See [here](https://www.google.com/url?q=https://docs.google.com/document/d/1BmZb
 
 -----
 
-Pin Change Interrupt
+PIN CHANGE INTERRUPT
 
 # Overview
 
@@ -4156,11 +4100,7 @@ TEACHER CHECK \_\_\_\_
 
 -----
 
-Asfsd
-
------
-
-Timer Interrupts
+TIMER INTERRUPTS
 
 # Overview
 
@@ -4194,7 +4134,7 @@ TEACHER CHECK \_\_\_\_
 
 -----
 
-RASPBERRY PI (RPI)
+RASPBERRY PI
 
 # Overview
 
@@ -4933,8 +4873,6 @@ The following is the python code that will send a number to your Arduino that in
 
 ####     time.sleep(.5)  
 
------
-
 # 
 
 TSP
@@ -5353,7 +5291,7 @@ void loop() {
 
 -----
 
-SSD1306 and Particle
+SSD1306 AND PARTICLE
 
 YOU MUST CONNECT MOSI (DATA) and CLK  
   
@@ -5793,8 +5731,6 @@ uci set network.lan.proto=dhcp
 
 #### uci commit network
 
------
-
 6.  NOTE: The following might be useful. Need to research these options.
 
 #### uci set network.lan.ipv6=0  
@@ -5855,8 +5791,6 @@ You need to disable the assignment of addresses (downstream) via DHCP in order t
                 Or
 
 #### root@OpenWrt:\~\# uci show wireless
-
------
 
 2.  Enable wireless
 
@@ -6274,7 +6208,7 @@ TEACHER CHECK \_\_\_\_\_
 
 -----
 
-Python Mido
+PYTHON MIDO
 
 Install mido
 
@@ -6350,11 +6284,13 @@ If stopped jobs on ttymidi a kill will not kill you need to use
 
 -----
 
-Kill -SIGKILL
+Kill SIGKILL
 
 Do not use sudo with kill
 
 Ttymidi sets up a
+
+-----
 
 COMPLEX LOGIC CIRCUITS
 
@@ -6528,8 +6464,6 @@ Current:                         \_\_\_\_\_
 Current:                         \_\_\_\_\_
 
 TEACHER CHECK \_\_\_\_\_
-
------
 
 -----
 
