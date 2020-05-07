@@ -1,6 +1,3 @@
-
-BUILDING A BREADBOARD ARDUINO
-
 # Overview
 
 In this lesson you are going to construct a Metromini/Arduino Uno on your breadboard. The advantage of building a the Arduino on a breadboard is that:

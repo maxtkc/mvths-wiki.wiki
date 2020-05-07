@@ -1,6 +1,3 @@
-
-BREADBOARD CIRCUIT
-
 # Overview
 
 Breadboards provide a convenient way to connect components together to make a circuit.

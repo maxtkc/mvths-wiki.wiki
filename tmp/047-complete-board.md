@@ -1,6 +1,3 @@
-
-COMPLETE BOARD
-
 Scotch bright board
 
 Solder parts

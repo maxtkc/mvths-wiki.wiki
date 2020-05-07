@@ -1,6 +1,3 @@
-
-CHALLENGE REVIEW
-
 # Overview
 
 Complete the following six challenges.

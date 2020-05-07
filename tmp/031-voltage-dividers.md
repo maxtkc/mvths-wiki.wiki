@@ -1,6 +1,3 @@
-
-VOLTAGE DIVIDERS
-
 # Overview
 
 Voltage dividers are use commonly used as way produce a variable voltage from a resistance-based sensor.

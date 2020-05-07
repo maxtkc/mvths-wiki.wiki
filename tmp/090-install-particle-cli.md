@@ -1,6 +1,3 @@
-
-INSTALL PARTICLE CLI
-
 Linux
 
 Install Latest version of node

@@ -1,6 +1,3 @@
-
-RPI ROUTER
-
 1.  Download image
 
 <!-- end list -->

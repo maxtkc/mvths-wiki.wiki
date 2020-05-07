@@ -1,6 +1,3 @@
-
-SSD1306 AND PARTICLE
-
 YOU MUST CONNECT MOSI (DATA) and CLK  
   
 // use hardware SPI  

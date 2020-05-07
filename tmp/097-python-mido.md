@@ -1,6 +1,3 @@
-
-PYTHON MIDO
-
 Install mido
 
 Install python-rtmidi

@@ -1,6 +1,3 @@
-
-CIRCUIT BOARD DESIGN
-
 # Overview
 
 Once you have finished the tutorials, you are ready to design your circuit using Eagle. Follow the steps below when designing your board.

@@ -11,6 +11,8 @@ for i, page in enumerate(contents, start=1):
     # get rid of spaces
     title = title.replace(' ', '-')
 
+    page = '\n'.join(page.split('\n')[3:])
+
     # write the page to a file
     with open('tmp/{:03d}-{}.md'.format(i, title), 'w') as f:
         f.write(page)

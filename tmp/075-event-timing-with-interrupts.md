@@ -1,4 +1,1 @@
-
-EVENT TIMING WITH INTERRUPTS
-
 # Overview
