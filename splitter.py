@@ -9,7 +9,7 @@ for i, page in enumerate(contents, start=1):
     title = title.lower()
 
     # get rid of spaces
-    title = title.replace(' ', '_')
+    title = title.replace(' ', '-')
 
     # write the page to a file
     with open('tmp/{}-{}.md'.format(i, title), 'w') as f:
