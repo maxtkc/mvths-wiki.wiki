@@ -12,7 +12,7 @@ for i, page in enumerate(contents, start=1):
     title = title.replace(' ', '-')
 
     # write the page to a file
-    with open('tmp/{}-{}.md'.format(i, title), 'w') as f:
+    with open('tmp/{:03d}-{}.md'.format(i, title), 'w') as f:
         f.write(page)
 
 # pandoc LessonsElectronicsandCS.html -o all.md -f html-native_divs-native_spans-raw_html-auto_identifiers -t gfm-raw_html-auto_identifiers --wrap=none
