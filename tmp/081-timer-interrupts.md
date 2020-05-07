@@ -23,7 +23,7 @@ TEACHER CHECK \_\_\_
 
 Modify your code so that the LED flashes at a frequency of close to 488 Hz. In order to do this, you will need to change the prescale value for Timer0. Show your calculations below.
 
-TEACHER CHECK \_\_\_\_
+TEACHER CHECK `______`
 
 ### Challenge
 
